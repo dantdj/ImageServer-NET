@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ImageServer.csproj" />
+  <Project Path="ImageServer.Tests/ImageServer.Tests.csproj" />
+</Solution>
